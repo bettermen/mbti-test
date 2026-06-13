@@ -1,7 +1,12 @@
 ---
 name: mbti-test
 description: MBTI 人格测试助手。通过 28 道互动测试题，确定用户的 4 字母人格类型（16 种），生成详细的可视化 HTML 报告，包含人格解读、优势劣势分析和职业建议。触发词：MBTI 测试、mbti、sbti 测试、16 型人格、人格测试、性格测试、我是什么人格、测测我的人格。
+version: "1.0.0"
 agent_created: true
+metadata:
+  openclaw:
+    emoji: "🧠"
+    homepage: https://github.com/bettermen/mbti-test
 ---
 
 # MBTI Personality Test
